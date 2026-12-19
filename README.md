@@ -120,6 +120,7 @@ This is the next expansion layer for the list: domain agents for CAD, manufactur
 - [Latent Space](https://www.latent.space/podcast) - Podcast with deep dives and interviews on frontier AI topics.
 - [Stratechery](https://stratechery.com/) - Newsletter and podcast focused on tech strategy, industry analysis, and AI trends.
 - [Smol AI News](https://news.smol.ai/) by smol.ai - Daily AI newsletter with curated links, commentary, and key updates across models, tools, and research.
+- [SignalBrief](https://brief.flashwavealert.com/) - Free English web briefing covering AI adoption, agents, research, policy, and market signals with source links and audio.
 
 ## Personal Recommendation
 
